@@ -241,14 +241,14 @@
     padding: 40px 32px;
     gap: 24px;
     border-right: none !important;
-    border-bottom: 1px solid rgba(255, 255, 255, .04) !important;
+    border-bottom: 1px solid rgba(102, 126, 234, .14) !important;
   }
   .ch-stat:nth-child(odd) {
     border-right: none;
   }
   .ch-stat:nth-child(1),
   .ch-stat:nth-child(2) {
-    border-bottom: 1px solid rgba(255, 255, 255, .04);
+    border-bottom: 1px solid rgba(102, 126, 234, .14);
   }
   .ch-stat-n {
     font-size: clamp(56px, 12vw, 80px);
@@ -271,7 +271,7 @@
     padding: 60px 32px;
     border-right: none !important;
     border-left: none !important;
-    border-bottom: 1px solid rgba(255, 255, 255, .05);
+    border-bottom: 1px solid rgba(102, 126, 234, .15);
   }
   .pain-vis {
     padding: 48px 32px;
@@ -369,7 +369,7 @@
   }
   .outro-stat {
     padding: 40px 24px;
-    border-bottom: 1px solid rgba(255, 255, 255, .06);
+    border-bottom: 1px solid rgba(102, 126, 234, .16);
   }
   .outro-num {
     font-size: 48px;
